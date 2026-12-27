@@ -9,6 +9,9 @@ dist/
 .env.local
 .env.*.local
 
+# Keep local CV PDFs out of git (site uses Google Drive link)
+*.pdf
+
 # IDE & Editor files
 .vscode/
 .idea/
