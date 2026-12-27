@@ -1,0 +1,316 @@
+{
+  "schemaVersion": 1,
+  "repo": {
+    "owner": "0xmahmoudd",
+    "name": "0xmahmoudd.github.io",
+    "branch": "main"
+  },
+  "sectionNames": {
+    "about": "about",
+    "experience": "experience",
+    "projects": "projects",
+    "education": "education",
+    "contact": "contact"
+  },
+  "profile": {
+    "name": "Mahmoud Ayman",
+    "role": "Software Engineer",
+    "photo": "",
+    "intro": "Software engineer in Cairo. I build backends with ASP.NET Core, Go, and PostgreSQL, and I like figuring out why slow queries are slow.",
+    "about": "I am a T-shaped engineer: deep in backend development, with hands-on frontend experience in React as well. I graduated in Computer Science from Beni Suef University and spent a lot of time on problem solving (300+ problems across LeetCode, NeetCode, and Codeforces) before focusing on building web APIs, databases, and developer tools.\n\nI am currently preparing for AWS Certified Solutions Architect – Associate (SAA-C03). I also care about open source and I am currently contributing to [OneBusAway/maglev](https://github.com/OneBusAway/maglev), a Go rewrite of the OneBusAway REST API server.",
+    "cvUrl": "https://drive.google.com/file/d/1VL8_lbFo1PpeAQ2pou9koNXolgelmM17/view?usp=drive_link"
+  },
+  "system": [
+    { "key": "role", "value": "Software Engineer" },
+    { "key": "at", "value": "Digizilla" },
+    { "key": "location", "value": "Cairo, Egypt" },
+    { "key": "backend", "value": "ASP.NET Core, Go, Python (Odoo)" },
+    { "key": "databases", "value": "PostgreSQL, SQL Server" },
+    { "key": "frontend", "value": "React, JavaScript, Vite" },
+    { "key": "infra", "value": "Docker, CI/CD, Linux, AWS (SAA-C03 prep)" },
+    { "key": "open_source", "value": "OneBusAway/maglev, Checkstyle, pgwatch" }
+  ],
+  "skills": [
+    {
+      "group": "Languages",
+      "items": ["C#", "Golang", "SQL", "C++", "Java", "Python", "JavaScript"]
+    },
+    {
+      "group": "Frameworks & Databases",
+      "items": ["ASP.NET Core", "EF Core", "SignalR", "React", "LINQ", "PostgreSQL", "SQL Server", "Odoo"]
+    },
+    {
+      "group": "Tools & Concepts",
+      "items": ["Docker", "Kubernetes", "Microservices", "CI/CD", "AWS", "Linux", "Git", "REST APIs", "Unit Testing", "Clean Architecture", "SOLID"]
+    }
+  ],
+  "experience": [
+    {
+      "id": "digizilla",
+      "title": "Software Engineer",
+      "org": "Digizilla",
+      "location": "Cairo, Egypt",
+      "period": "Sep 2026 – Present",
+      "link": "",
+      "summary": "Building and customizing Odoo ERP modules and supporting delivery workflows for client projects.",
+      "highlights": [
+        "Develop and customize Odoo ERP modules with Python and JavaScript to meet client requirements from the functional team.",
+        "Handle Docker and CI/CD tasks such as writing Dockerfiles and preparing staging environments for client testing and demos.",
+        "Write unit tests, fix reported bugs, solve support tickets within agreed SLAs, and write technical documentation."
+      ],
+      "tags": ["Python", "JavaScript", "Odoo", "Docker", "CI/CD"]
+    },
+    {
+      "id": "onebusaway-maglev",
+      "title": "Open Source Contributor",
+      "org": "OneBusAway/maglev",
+      "location": "Remote",
+      "period": "Present",
+      "link": "https://github.com/OneBusAway/maglev",
+      "summary": "Currently contributing to OneBusAway/maglev, a Go rewrite of the OneBusAway REST API server.",
+      "highlights": [],
+      "tags": ["Go", "REST APIs", "Open Source"]
+    },
+    {
+      "id": "checkstyle",
+      "title": "Open Source Contributor",
+      "org": "Checkstyle",
+      "location": "Remote",
+      "period": "Feb 2025 – Apr 2025",
+      "link": "https://github.com/checkstyle/checkstyle",
+      "summary": "Merged 5 pull requests in Java, mostly improving tests, docs, and CI checks.",
+      "highlights": [
+        "Added a regression test for XML escaping in XMLLogger that killed a PIT mutation.",
+        "Split large naming-check input files to remove FileLength suppressions and added exact expected violation messages for MemberNameCheck across 17 files.",
+        "Updated the documented Javadoc AST for @throws to match the real parser output."
+      ],
+      "tags": ["Java", "Testing", "AST", "Open Source"]
+    },
+    {
+      "id": "pgwatch-oss",
+      "title": "Open Source Contributor",
+      "org": "pgwatch",
+      "location": "Remote",
+      "period": "2025",
+      "link": "https://github.com/cybertec-postgresql/pgwatch",
+      "summary": "Merged 2 pull requests in Go/PostgreSQL.",
+      "highlights": [
+        "Fixed an unreturned error in MultiWriter.DefineMetrics().",
+        "Improved test coverage for PostgresMetricReaderWriter."
+      ],
+      "tags": ["Go", "PostgreSQL", "Open Source"]
+    }
+  ],
+  "education": [
+    {
+      "id": "bsu-cs",
+      "title": "B.Sc. in Computer Science",
+      "institution": "Beni Suef University, Faculty of Computers and Artificial Intelligence",
+      "location": "Beni Suef, Egypt",
+      "period": "Sep 2022 – Jul 2026",
+      "details": "GPA: 3.25 / 4.00",
+      "credentialUrl": "",
+      "tags": [
+        "Data Structures",
+        "Algorithm Design",
+        "Software Engineering",
+        "Operating Systems",
+        "Database Internals",
+        "Networking",
+        "Artificial Intelligence",
+        "Machine Learning",
+        "Compiler Construction"
+      ]
+    },
+    {
+      "id": "aws-saa-prep",
+      "title": "AWS Certified Solutions Architect – Associate (SAA-C03) Prep",
+      "institution": "Manara Tech",
+      "location": "",
+      "period": "In progress",
+      "details": "Covers core AWS services, resilient multi-AZ architecture design, RDS PostgreSQL, EC2 Auto Scaling, S3/CloudFront, and the Well-Architected Framework.",
+      "credentialUrl": "https://drive.google.com/file/d/1ZDe3fGhsP7HgRxDNhS0C72h72FPEuCVY/view?usp=drive_link",
+      "tags": ["AWS", "EC2", "RDS", "S3", "CloudFront", "WAF"]
+    },
+    {
+      "id": "mastering-aspnet-apis",
+      "title": "Mastering ASP.NET Core APIs",
+      "institution": "Udemy",
+      "location": "",
+      "period": "2024",
+      "details": "Designing, building, securing, and testing RESTful APIs with ASP.NET Core, EF Core, Clean Architecture, JWT authentication, and OpenAPI.",
+      "credentialUrl": "https://drive.google.com/file/d/1Ndq2R-foh-XqOKrmD9Z28IETGanAM0dN/view?usp=drive_link",
+      "tags": ["ASP.NET Core", "EF Core", "Clean Architecture", "JWT", "OpenAPI"]
+    }
+  ],
+  "contacts": [
+    {
+      "id": "email",
+      "label": "Email",
+      "value": "mahmoud.ayman.fcai@gmail.com",
+      "href": "mailto:mahmoud.ayman.fcai@gmail.com",
+      "copyable": true
+    },
+    {
+      "id": "github",
+      "label": "GitHub",
+      "value": "github.com/0xmahmoudd",
+      "href": "https://github.com/0xmahmoudd",
+      "copyable": false
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "value": "linkedin.com/in/0xmahmoudd",
+      "href": "https://www.linkedin.com/in/0xmahmoudd",
+      "copyable": false
+    },
+    {
+      "id": "phone",
+      "label": "Phone",
+      "value": "+201155020441",
+      "href": "tel:+201155020441",
+      "copyable": true
+    },
+    {
+      "id": "location",
+      "label": "Location",
+      "value": "Cairo, Egypt",
+      "href": "",
+      "copyable": false
+    }
+  ],
+  "projects": [
+    {
+      "id": "mockapis",
+      "title": "MockAPIs",
+      "badge": "Full Stack",
+      "summary": "Full-stack platform for designing custom schemas and generating mock REST APIs with configurable resources and automated fake data.",
+      "description": "Built with an ASP.NET Core (.NET 9) backend and React frontend. Also designed an AWS architecture (EC2 Auto Scaling, RDS PostgreSQL, CloudFront/S3, WAF) based on the Well-Architected Framework, containerized the app, and deployed the live prototype to Railway, Supabase, and Vercel.",
+      "stack": ["ASP.NET Core", "React", "PostgreSQL", "Docker", "AWS", "Railway", "Vercel"],
+      "repoUrl": "https://github.com/0xmahmoudd/MockAPIs",
+      "demoUrl": "https://mock-apis-nine.vercel.app/",
+      "notes": [
+        {
+          "id": "mockapis-pagination",
+          "date": "",
+          "title": "Moved pagination into PostgreSQL",
+          "body": "Pagination was originally evaluated in memory after loading records. Moving the pagination logic down to PostgreSQL cut latency by 98.4% (859ms to 13.5ms) and increased throughput by ~80% in k6 tests (50 concurrent users, 10K records)."
+        },
+        {
+          "id": "mockapis-aws",
+          "date": "",
+          "title": "Designed AWS Well-Architected blueprint and deployed prototype",
+          "body": "Mapped out an AWS deployment with EC2 Auto Scaling, RDS PostgreSQL, CloudFront/S3, and WAF. Containerized the service and shipped the working prototype on Railway, Supabase, and Vercel."
+        }
+      ],
+      "articles": [
+        {
+          "slug": "mockapis-postgresql-pagination",
+          "title": "Moving Pagination to PostgreSQL in MockAPIs",
+          "summary": "How pushing pagination down to PostgreSQL fixed an in-memory bottleneck and dropped k6 latency from 859ms to 13.5ms on 10K records.",
+          "date": "2025",
+          "tags": ["ASP.NET Core", "EF Core", "PostgreSQL", "k6"],
+          "status": "published"
+        }
+      ]
+    },
+    {
+      "id": "mechanic-shop",
+      "title": "MechanicShop API",
+      "badge": "Clean Architecture",
+      "summary": "RESTful API for an auto repair shop covering repair tasks, inventory, and invoicing with JWT auth and RBAC.",
+      "description": "Built using ASP.NET Core 9, EF Core, and PostgreSQL with Clean Architecture. The database schema preserves historical pricing data and uses Unit of Work to keep invoicing consistent.",
+      "stack": ["C#", "ASP.NET Core 9", "EF Core", "PostgreSQL", "k6"],
+      "repoUrl": "https://github.com/0xmahmoudd/Mechanic-Shop",
+      "demoUrl": "",
+      "notes": [
+        {
+          "id": "mechanic-queries",
+          "date": "",
+          "title": "Pushed pagination, filtering, and joins to PostgreSQL",
+          "body": "Refactored list and lookup endpoints so pagination, filtering, and joins run inside PostgreSQL instead of application memory. In k6 load tests, average response time dropped 98.9% (2.72s to 28ms) and throughput increased 365%."
+        },
+        {
+          "id": "mechanic-pricing",
+          "date": "",
+          "title": "Preserved historical pricing and transactional invoicing",
+          "body": "Modeled the schema to keep historical pricing intact even when catalog prices change later, wrapped invoicing updates in Unit of Work, and protected endpoints with JWT authentication and RBAC."
+        }
+      ],
+      "articles": []
+    },
+    {
+      "id": "pgwatch-copilot",
+      "title": "pgwatch Copilot Demo",
+      "badge": "Go CLI",
+      "summary": "CLI built on top of pgwatch that turns plain-English questions into validated, read-only PostgreSQL queries.",
+      "description": "Written in Go with a five-step query pipeline: question → schema inspect → SQL generation → validation → execution. Introspects live tables and JSONB keys, configures Gemini for deterministic output, and enforces read-only, timed-out execution.",
+      "stack": ["Golang", "PostgreSQL", "CLI", "Gemini"],
+      "repoUrl": "https://github.com/Mahmoud-Ayman-Saleh/pgwatch-copilot-demo",
+      "demoUrl": "https://youtu.be/7r7parBjPwE?si=UMDRcQQ76PhA8fgl",
+      "notes": [
+        {
+          "id": "pgwatch-safety",
+          "date": "",
+          "title": "Added SQL validation and read-only execution safety layer",
+          "body": "Built a validation step that blocks risky SQL functions and restricts execution to read-only, timed-out queries. Wrote unit tests specifically covering the SQL validation rules."
+        },
+        {
+          "id": "pgwatch-introspect",
+          "date": "",
+          "title": "Added live schema and JSONB key introspection",
+          "body": "Inspected live PostgreSQL tables and JSONB keys to give the LLM (Gemini) accurate schema context, and configured it for deterministic output."
+        }
+      ],
+      "articles": [
+        {
+          "slug": "pgwatch-copilot-pipeline",
+          "title": "Building a Safe Natural-Language Query Pipeline for pgwatch in Go",
+          "summary": "Walking through the schema inspection, deterministic generation, validation, and read-only execution steps behind pgwatch Copilot.",
+          "date": "2025",
+          "tags": ["Go", "PostgreSQL", "pgwatch", "CLI"],
+          "status": "published"
+        }
+      ]
+    },
+    {
+      "id": "askfm",
+      "title": "AskFm Full-Stack Platform",
+      "badge": "Realtime",
+      "summary": "Social Q&A platform with JWT authentication and real-time notifications pushed through SignalR.",
+      "description": "Full-stack app with an ASP.NET Core N-Tier backend, SQL Server, React + Vite frontend, and xUnit tests.",
+      "stack": ["ASP.NET Core", "EF Core", "SignalR", "SQL Server", "React", "Vite", "xUnit"],
+      "repoUrl": "https://github.com/0xmahmoudd/AskFmBackend/tree/Develop",
+      "demoUrl": "https://youtu.be/MUeUZzyzSoA?si=2UQhasBaNozVdtMS",
+      "notes": [
+        {
+          "id": "askfm-nplus1",
+          "date": "",
+          "title": "Fixed N+1 queries and slow bulk updates",
+          "body": "Refactored the data layer using compiled IQueryable projections and batched lookups, bringing response times from timeouts (>30s) down to sub-300ms on 15,000+ records. Switched bulk updates to EF Core ExecuteUpdateAsync."
+        }
+      ],
+      "articles": []
+    },
+    {
+      "id": "quiz-monitor",
+      "title": "Quiz Monitor",
+      "badge": "Graduation Project",
+      "summary": "Backend RESTful API for the full exam lifecycle of an AI-driven proctoring platform.",
+      "description": "Built with ASP.NET Core 9 and EF Core using an N-Tier architecture serving both student web and instructor mobile clients. Designed the PostgreSQL schema on Supabase using Unit of Work and Repository patterns.",
+      "stack": ["ASP.NET Core 9", "PostgreSQL", "EF Core", "Docker", "Supabase", "Railway"],
+      "repoUrl": "https://github.com/Quiz-Monitor/Backend",
+      "demoUrl": "",
+      "notes": [
+        {
+          "id": "quiz-logging",
+          "date": "",
+          "title": "Added real-time cheating event logging and Docker deployment",
+          "body": "Built a logging system to record AI-detected cheating events (eye-tracking anomalies, tab switching) in real time, and containerized the API with a multi-stage Dockerfile deployed to Railway."
+        }
+      ],
+      "articles": []
+    }
+  ]
+}
