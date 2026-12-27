@@ -1,0 +1,97 @@
+/* Catppuccin Mocha (dark) & Catppuccin Latte (light) design tokens */
+:root,
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg-crust: #11111b;
+  --bg-mantle: #181825;
+  --bg-base: #1e1e2e;
+  --bg-surface: #252538;
+  --bg-surface-hover: #313244;
+  --bg-overlay: rgba(17, 17, 27, 0.72);
+
+  --border: #313244;
+  --border-subtle: #28293b;
+  --border-active: #cba6f7;
+
+  --text: #cdd6f4;
+  --text-sub: #a6adc8;
+  --text-muted: #7f849c;
+
+  --accent: #cba6f7;
+  --accent-soft: rgba(203, 166, 247, 0.14);
+  --accent-fg: #11111b;
+  --blue: #89b4fa;
+  --blue-soft: rgba(137, 180, 250, 0.14);
+  --green: #a6e3a1;
+  --green-soft: rgba(166, 227, 161, 0.14);
+  --yellow: #f9e2af;
+  --yellow-soft: rgba(249, 226, 175, 0.14);
+  --red: #f38ba8;
+  --red-soft: rgba(243, 139, 168, 0.14);
+  --teal: #94e2d5;
+  --teal-soft: rgba(148, 226, 213, 0.14);
+
+  --shadow-lg: 0 20px 60px rgba(0, 0, 0, 0.45);
+  --shadow-pane: 0 2px 10px rgba(0, 0, 0, 0.22);
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+  --bg-crust: #dce0e8;
+  --bg-mantle: #e6e9ef;
+  --bg-base: #eff1f5;
+  --bg-surface: #f7f8fb;
+  --bg-surface-hover: #ccd0da;
+  --bg-overlay: rgba(76, 79, 105, 0.35);
+
+  --border: #bcc0cc;
+  --border-subtle: #ccd0da;
+  --border-active: #8839ef;
+
+  --text: #4c4f69;
+  --text-sub: #5c5f77;
+  --text-muted: #6c6f85;
+
+  --accent: #8839ef;
+  --accent-soft: rgba(136, 57, 239, 0.12);
+  --accent-fg: #eff1f5;
+  --blue: #1e66f5;
+  --blue-soft: rgba(30, 102, 245, 0.12);
+  --green: #40a02b;
+  --green-soft: rgba(64, 160, 43, 0.12);
+  --yellow: #df8e1d;
+  --yellow-soft: rgba(223, 142, 29, 0.14);
+  --red: #d20f39;
+  --red-soft: rgba(210, 15, 57, 0.12);
+  --teal: #179299;
+  --teal-soft: rgba(23, 146, 153, 0.12);
+
+  --shadow-lg: 0 20px 55px rgba(76, 79, 105, 0.18);
+  --shadow-pane: 0 2px 8px rgba(76, 79, 105, 0.08);
+}
+
+/* VS Code "Dark 2026" code surface tokens — IDENTICAL in BOTH light and dark site themes */
+:root,
+:root[data-theme='dark'],
+:root[data-theme='light'] {
+  --code-bg: #121314;
+  --code-fg: #bbbebf;
+  --code-header-bg: #191a1b;
+  --code-border: #2a2b2c;
+  --code-muted: #8c8c8c;
+  --code-block-surface: #242526;
+  --code-inline-bg: #262626;
+  --code-inline-fg: #79c0ff;
+  --code-accent: #48a0c7;
+
+  --font-sans: 'IBM Plex Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --gap: 0.9rem;
+  --max-w: 72rem;
+  --topbar-h: 3.1rem;
+  --bottomnav-h: 4.1rem;
+}
